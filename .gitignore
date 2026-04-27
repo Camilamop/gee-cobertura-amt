@@ -1,0 +1,32 @@
+# Google Earth Engine exports (local copies)
+exports/
+*.tif
+*.geotiff
+*.shp
+*.dbf
+*.shx
+*.prj
+*.cpg
+
+# Python (if any local processing scripts are added)
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor configs
+.vscode/
+.idea/
+
+# Local notes (not for repo)
+notas_locales.txt
+scratch.js
